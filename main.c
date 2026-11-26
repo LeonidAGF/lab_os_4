@@ -126,5 +126,5 @@ int main() {
     free(line);
     free(filename);
 
-    return 0;
+    return error;
 }
